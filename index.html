@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 03</title>
+</head>
+<body>
+    <h1>DOM: Página Interativa com JavaScript</h1>
+
+    <button id="botaoIncrementar" onclick="aumentar()">Incrementar</button>
+    <button id="botaoDecrementar" onclick="diminuir()">Decrementar</button>
+    <br><br>
+    <p id="resultado">0</p>
+
+    <br><br>
+
+    <input type="text" placeholder="Digite aqui" id="campoEntrada">
+    <p>caracteres <span id="contador">0</span></p>
+    <div id="textos"></div>
+    <br><br>
+
+    <p>Escolha o tipo de lista: </p>
+    <select id="tipoLista">
+        <option value="ul">Lista não ordenada</option>
+        <option value="ol">Lista ordenada</option>
+    </select>
+    <button id="botaoLista">Adicionar Lista</button>
+
+    <div id="listas"></div>
+
+    <br><br>
+
+    <button id="resetar">Resetar Tudo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
